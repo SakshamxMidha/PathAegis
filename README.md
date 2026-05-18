@@ -280,11 +280,10 @@ PathAegis/
 
 # 👩‍💻 Author
 
-## Pavithra Sunilkumar
+## Pavithra Sunilkumar and Saksham Midha
 
-- LinkedIn: https://linkedin.com/in/pavithra-sunilkumar68
-- GitHub: https://github.com/pavithrasunilkumar
-- Portfolio: https://vermillion-panda-a08876.netlify.app/
+- LinkedIn: https://linkedin.com/in/pavithra-sunilkumar68 || https://linkedin.com/in/saksham-midha
+- GitHub: https://github.com/pavithrasunilkumar || https://github.com/SakshamxMidha
 
 ---
 
